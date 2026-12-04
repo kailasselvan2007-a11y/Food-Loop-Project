@@ -1,0 +1,6 @@
+{
+  "name": "FoodLoop",
+  "description": "Reschedule, redirect, and rescue food with intelligent delivery technology. FoodLoop connects customers, restaurants, couriers, and community food hubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
